@@ -6,7 +6,7 @@
 // ===================================
 
 // నీ Gemini API Key ఇక్కడ పెట్టు
-const API_KEY = "YOUR_GEMINI_API_KEY_HERE";
+const API_KEY = "YOUR_API_KEY";
 
 const MODEL = "gemini-2.5-flash";
 const API_URL =
